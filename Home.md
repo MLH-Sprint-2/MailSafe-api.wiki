@@ -1,5 +1,9 @@
 Welcome to the MailSafe wiki!
 
+Initilalize project `docker-compose run app sh -c "django-admin.py startproject app ."`
+
+
+
 ARCHITECTURE
 
 DATABASE
