@@ -6,3 +6,7 @@
 * volume allows us to get update from local to docker container in real time
 * map app directory to app directory in docker image
 * command to run application
+
+run using `docker-compose build`
+
+
